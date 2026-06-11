@@ -4,13 +4,17 @@
 
 In our field monitoring work, we organized our dataset in a systematic and reusable way so that future cohorts can understand the dataset, repeat the analysis, and extend the work if needed.
 
-![Restored Site](images/restored-site.png)
+<p align="center">
+  <img src="images/restored-site.png" alt="Restored Site" width="700">
+</p>
 
 <p align="center"><em>(Fig 1. Restored Site)</em></p>
 
 Each site is 20 m x 20 m. The site is divided using transects to form a regular sampling grid. For canopy cover, soil measurements, and herbaceous cover, each recorded point represents a position along a transect. For DBH measurements, the data are organized by plots. Each plot may contain multiple trees, and each tree may contain one or more stems.
 
-![Site formulation](images/site-formulation.png)
+<p align="center">
+  <img src="images/site-formulation.png" alt="Site formulation" width="400">
+</p>
 
 <p align="center"><em>(Fig. 2 Site formulation)</em></p>
 
